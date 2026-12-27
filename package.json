@@ -1,0 +1,34 @@
+{
+  "name": "fba-5box-placement-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI comparing Amazon FBA minimal-split (1 location) inbound placement fees against 5+ carton Amazon-optimized split shipments and SPD/LTL freight.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "fba-5box-placement-cli": "bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "amazon-fba",
+    "inbound-placement",
+    "supply-chain",
+    "ecommerce",
+    "carton-split",
+    "shipping",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/fba-inbound-optimizer/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/fba-5box-placement-cli.git"
+  },
+  "dependencies": {}
+}

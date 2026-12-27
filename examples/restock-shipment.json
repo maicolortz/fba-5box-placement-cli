@@ -1,0 +1,17 @@
+{
+  "shipmentName": "Q1 Insulated Bottle Restock",
+  "originRegion": "West",
+  "unitsPerCarton": 40,
+  "cartons": 10,
+  "boxWeightLb": 36,
+  "boxLengthIn": 22,
+  "boxWidthIn": 16,
+  "boxHeightIn": 14,
+  "sizeTier": "large-standard",
+  "prepFeePerUnitUsd": 0,
+  "minimalSplitRatePerUnitUsd": 0.42,
+  "partialSplitRatePerUnitUsd": 0.24,
+  "spdCostPerBoxSingleFcUsd": 19.5,
+  "spdCostPerBoxPartialFcUsd": 22.8,
+  "spdCostPerBox5WayFcUsd": 26.4
+}
